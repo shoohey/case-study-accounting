@@ -950,8 +950,8 @@
     <section id="scene10" class="scene">
         <div class="result-content">
             <div class="scene-label" data-anim="fadeInUp" data-delay="0">RESULT 01</div>
-            <div class="result-big-num" data-anim="fadeInScale" data-delay="100"><span id="counter1">0</span></div>
-            <h2 class="result-title" data-anim="fadeInUp" data-delay="200">作業時間を93%削減</h2>
+            <div class="result-big-num" data-anim="fadeInScale" data-delay="100"><span id="counter1">0</span>%</div>
+            <h2 class="result-title" data-anim="fadeInUp" data-delay="200">作業時間を削減</h2>
             <p class="result-desc" data-anim="fadeInUp" data-delay="300">4時間かかっていた決算書作成が、わずか15分で完了。AIが試算表を読み取り、科目分類・集計・決算書生成までを自動化。担当者は確認と微調整だけに集中できる。</p>
         </div>
     </section>
@@ -960,9 +960,9 @@
     <section id="scene11" class="scene">
         <div class="result-content">
             <div class="scene-label" data-anim="fadeInUp" data-delay="0">RESULT 02</div>
-            <div class="result-big-num" data-anim="fadeInScale" data-delay="100"><span id="counter2">0</span></div>
-            <h2 class="result-title" data-anim="fadeInUp" data-delay="200">属人化を解消し標準化を実現</h2>
-            <p class="result-desc" data-anim="fadeInUp" data-delay="300">ベテランの経験に頼っていた勘定科目の分類や決算処理をAIが担うことで、誰が担当しても同品質の決算書を作成可能に。繁忙期のボトルネックを解消。</p>
+            <div class="result-big-num" data-anim="fadeInScale" data-delay="100"><span id="counter2">3</span>件</div>
+            <h2 class="result-title" data-anim="fadeInUp" data-delay="200">差し戻しをゼロに</h2>
+            <p class="result-desc" data-anim="fadeInUp" data-delay="300">手作業での転記・集計ミスがなくなり、差し戻しがゼロに。AIが貸借の整合性を自動チェックし、前期比較による異常値検出も行うため、ミスを根本から排除。</p>
         </div>
     </section>
 
@@ -970,9 +970,9 @@
     <section id="scene12" class="scene">
         <div class="result-content">
             <div class="scene-label" data-anim="fadeInUp" data-delay="0">RESULT 03</div>
-            <div class="result-big-num" data-anim="fadeInScale" data-delay="100"><span id="counter3">3</span></div>
-            <h2 class="result-title" data-anim="fadeInUp" data-delay="200">差し戻しをゼロに</h2>
-            <p class="result-desc" data-anim="fadeInUp" data-delay="300">手作業での転記・集計ミスがなくなり、差し戻しがゼロに。AIが貸借の整合性を自動チェックし、前期比較による異常値検出も行うため、ミスを根本から排除。</p>
+            <div class="result-big-num" data-anim="fadeInScale" data-delay="100"><span id="counter3">240</span>分</div>
+            <h2 class="result-title" data-anim="fadeInUp" data-delay="200">15分で決算書が完成</h2>
+            <p class="result-desc" data-anim="fadeInUp" data-delay="300">ベテランの経験に頼っていた勘定科目の分類や決算処理をAIが担うことで、誰が担当しても同品質の決算書を作成可能に。属人化を解消し、繁忙期のボトルネックも解消。</p>
         </div>
     </section>
 
@@ -1040,9 +1040,9 @@
         }
 
         function startCounterAnimation(sceneIdx) {
-            if (sceneIdx === 9) animateCounter('counter1', 0, 15, 2000, '分');
-            if (sceneIdx === 10) animateCounter('counter2', 100, 0, 2000, '%');
-            if (sceneIdx === 11) animateCounter('counter3', 3, 0, 1800, '件');
+            if (sceneIdx === 9) animateCounter('counter1', 0, 93, 2000, '%');
+            if (sceneIdx === 10) animateCounter('counter2', 3, 0, 2000, '件');
+            if (sceneIdx === 11) animateCounter('counter3', 240, 15, 1800, '分');
         }
 
         function animateCounter(id, start, end, duration, suffix) {
